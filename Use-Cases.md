@@ -427,8 +427,8 @@
     <td colspan="3">User selects a username on the screen</td>
   </tr>
   <tr>
-    <td><b>Precondition</b>Username exists in the system</td>
-    <td colspan="3"></td>
+    <td><b>Precondition</b></td>
+    <td colspan="3">Username exists in the system</td>
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
