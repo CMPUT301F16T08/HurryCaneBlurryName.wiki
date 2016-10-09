@@ -10,11 +10,11 @@ HurryCaneBlurry is an Uber-like software that allows users to become either ride
 <a name="for" />
 ## What Is HurryCaneBlurryName For?
 HurryCaneBlurryName is designed to do the following:
-    * Initiate a Ride by Riders
-    * Accept a Ride by Drivers
-    * Status of a Ride
-    * Completion of a Ride
-    * Payment Transfer
+* Initiate a Ride by Riders
+* Accept a Ride by Drivers
+* Status of a Ride
+* Completion of a Ride
+* Payment Transfer
 
 <a name="tech" />
 ## Tech Details
