@@ -1,3 +1,4 @@
+![temp logo](http://www.nhc.noaa.gov/images/hurricanestrong.png)
 
 1. <a href="#what">What is HurryCaneBlurry?</a>
 2. <a href="#for">What is HurryCaneBlurryName For?</a>
