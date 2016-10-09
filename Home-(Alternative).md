@@ -1,0 +1,21 @@
+
+1. <a href="#what">What is HurryCaneBlurry?</a>
+2. <a href="#for">What is HurryCaneBlurryName For?</a>
+3. <a href="#tech">Tech Details</a>
+
+<a name="what" />
+## What is HurryCaneBlurry?
+HurryCaneBlurry is an Uber-like software that allows users to become either riders or drivers. Drivers are allowed to search for recent ride requests, and for riders to post requests for rides. Riders will describe the start and end of their ride and their suggested payment. Drivers will browse for nearby requests and accept ride requests that they are willing to fulfil.
+
+<a name="for" />
+## What Is HurryCaneBlurryName For?
+HurryCaneBlurryName is designed to do the following:
+    * Initiate a Ride by Riders
+    * Accept a Ride by Drivers
+    * Status of a Ride
+    * Completion of a Ride
+    * Payment Transfer
+
+<a name="tech" />
+## Tech Details
+The client is written in Java using Android Studio under a minimum API level 18 support. To import the project to Android Studio, make sure your computer has a minimum API 18 and a minimum Gradle Build Tools of 22.0.1 installed.
