@@ -1,1 +1,0 @@
-See [Release Planning](https://docs.google.com/a/ualberta.ca/spreadsheets/d/1386J_PdxEiXT3rXhUCOt9g60xWO6dWs706V9veVWPEk/edit?usp=sharing "Release Planning Gantt Chart")
