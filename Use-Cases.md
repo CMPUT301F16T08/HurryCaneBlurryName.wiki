@@ -338,7 +338,7 @@
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
-    <td colspan="3">
+    <td colspan="3">Notification bar may be extra work. Consider notifications in-app
   </tr>
 </table>
 
@@ -674,7 +674,7 @@
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
-    <td colspan="3">
+    <td colspan="3">Notification bar may be extra work. Consider notifications in-app
   </tr>
 </table>
 
