@@ -1,6 +1,7 @@
 1. <a href="#use">Use Cases and User Cases</a>
-2. <a href="#storyboard">Storyboard</a>
-3. <a href="#plan">Release Planning</a>
+2. <a href="#test-case">Test Cases</a>
+3. <a href="#storyboard">Storyboard</a>
+4. <a href="#plan">Release Planning</a>
 
 <a name="use" />
 ## Use Cases and User Cases
