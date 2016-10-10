@@ -6,6 +6,10 @@
 ## Use Cases and User Cases
 See [Use Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Use-Cases "Use-Cases") and User Cases
 
+<a name="test-case />
+## Test Cases
+See Test Cases
+
 <a name="storyboard" />
 ## Storyboard
 See Storyboard
