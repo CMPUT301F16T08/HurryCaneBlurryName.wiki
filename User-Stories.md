@@ -1,3 +1,11 @@
+_Needs in (Partial) User Story Form_
+
+_User needs are expressed in the form of partial user stories:_
+
+_As a [role], I want [goal]._
+
+_These descriptions may change to correct omissions and clarify noticed issues._
+
 ## Requests
 
 **US 01.01.01**
