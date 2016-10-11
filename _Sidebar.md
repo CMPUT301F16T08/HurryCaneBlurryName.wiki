@@ -2,4 +2,5 @@
 * [Development](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Development)
 * [Main](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Main)
 * [Home Alternative](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Home-(Alternative))
+* [User Stories](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/User-Stories)
 * [Use Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Use-Cases)
