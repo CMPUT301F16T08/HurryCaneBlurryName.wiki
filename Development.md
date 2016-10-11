@@ -4,8 +4,8 @@
 4. <a href="#plan">Release Planning</a>
 
 <a name="use" />
-## Use Cases and User Cases
-See [Use Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Use-Cases "Use-Cases") and User Cases
+## Use Cases
+See [Use Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Use-Cases "Use-Cases")
 
 <a name="test-case />
 ## Test Cases
