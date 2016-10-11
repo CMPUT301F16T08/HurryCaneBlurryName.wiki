@@ -683,7 +683,7 @@
     <td><b>Use Case ID</b></td>
     <td>UC-11</td>
     <td><b>Use Case name</b></td>
-    <td>DriverAcceptsRequest</td>
+    <td>ViewAcceptedRequest</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
