@@ -13,7 +13,7 @@ See Test Cases
 
 <a name="storyboard" />
 ## Storyboard
-See Storyboard
+See [Storyboard](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Storyboard "Storyboard")
 
 <a name="plan" />
 ## Release Planning
