@@ -7,7 +7,7 @@
 ## Use Cases
 See [Use Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Use-Cases "Use-Cases")
 
-<a name="test-case />
+<a name="test" />
 ## Test Cases
 See Test Cases
 
