@@ -33,7 +33,7 @@
     <td colspan="3">1. System prompts Rider for two locations
                 <br>2. Rider submits two locations
                 <br>3. System provides estimate of trip
-                <br>4. Rider confirms/submits payment for trip
+                <br>4. Rider confirms/submits estimate for trip
                 <br>5. System saves new request</td>
   </tr>
   <tr>
