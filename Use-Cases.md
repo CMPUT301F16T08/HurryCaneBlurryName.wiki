@@ -47,6 +47,7 @@
   <tr>
     <td><b>Constraints</b></td>
     <td colspan="3">Map API or map geo-location
+                <br>Offline requests will be made once reconnected
   </tr>
   <tr>
     <td><b>Includes</b></td>
@@ -62,8 +63,9 @@
   </tr>
   <tr>
     <td><b>Notes</b></td>
-    <td colspan="3">01.01.01
-                <br>01.06.01
+    <td colspan="3">US 01.01.01
+                <br>US 01.06.01
+                <br>US 08.03.01
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
@@ -321,11 +323,11 @@
   </tr>
   <tr>
     <td><b>Includes</b></td>
-    <td colspan="3">UC-2 ViewCurrentRequests
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Extends</b></td>
-    <td colspan="3">
+    <td colspan="3">UC-2 ViewCurrentRequests
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
@@ -449,7 +451,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">
+    <td colspan="3"> Viewable offline
   </tr>
   <tr>
     <td><b>Includes</b></td>
@@ -466,6 +468,7 @@
   <tr>
     <td><b>Notes</b></td>
     <td colspan="3">US 03.03.01
+                <br>US 08.02.01
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
@@ -653,7 +656,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">
+    <td colspan="3">Offline acceptances will be sent once reconnected
   </tr>
   <tr>
     <td><b>Includes</b></td>
@@ -671,6 +674,7 @@
     <td><b>Notes</b></td>
     <td colspan="3">US 05.01.01
                 <br>US 01.03.01
+                <br>US 08.04.01
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
@@ -719,7 +723,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">
+    <td colspan="3"> Viewable offline
   </tr>
   <tr>
     <td><b>Includes</b></td>
@@ -737,6 +741,7 @@
     <td><b>Notes</b></td>
     <td colspan="3">US 05.03.01
                 <br>US 05.02.01
+                <br>US 08.01.01
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
