@@ -2,7 +2,6 @@ Welcome to the  Team 8 : HurryCaneBlurryName Git repository.
 
 ![temp logo](http://www.nhc.noaa.gov/images/hurricanestrong.png)
 
--Fahrt
 
 #Requirements:
 -----------------------------------------------------------------------------------------------------
