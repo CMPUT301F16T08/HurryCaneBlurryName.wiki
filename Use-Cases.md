@@ -59,13 +59,13 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Notes</b></td>
     <td colspan="3">US 01.01.01
                 <br>US 01.06.01
                 <br>US 08.03.01
+  </tr>
+  <tr>
+    <td><b>Notes</b></td>
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
@@ -126,12 +126,12 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
+    <td colspan="3">US 01.02.01
+                <br>US 02.01.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
-    <td colspan="3">US 01.02.01
-                <br>US 02.01.01
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
@@ -194,11 +194,11 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
+    <td colspan="3">US 01.04.01</td>
   </tr>
   <tr>
     <td><b>Notes</b></td>
-    <td colspan="3">US 01.04.01</tr>
+    <td colspan="3">
   <tr>
     <td><b>Open Issues</b></td>
     <td colspan="3">
@@ -265,11 +265,11 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
+    <td colspan="3">US 01.05.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
-    <td colspan="3">US 01.05.01
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
@@ -331,12 +331,12 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
+    <td colspan="3">US 01.08.01
+                <br>US 05.04.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
-    <td colspan="3">US 01.08.01
-                <br>US 05.04.01
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
@@ -398,11 +398,11 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
+    <td colspan="3">US 01.07.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
-    <td colspan="3">US 01.07.01
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
@@ -463,12 +463,12 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
+    <td colspan="3">US 03.03.01
+                <br>US 08.02.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
-    <td colspan="3">US 03.03.01
-                <br>US 08.02.01
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
@@ -533,12 +533,12 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
+    <td colspan="3">US 03.01.01
+                <br>US 03.02.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
-    <td colspan="3">US 03.01.01
-                <br>US 03.02.01
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
@@ -601,12 +601,12 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
+    <td colspan="3">US 04.01.01
+                <br>US 04.02.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
-    <td colspan="3">US 04.01.01
-                <br>US 04.02.01
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
@@ -668,13 +668,13 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Notes</b></td>
     <td colspan="3">US 05.01.01
                 <br>US 01.03.01
                 <br>US 08.04.01
+  </tr>
+  <tr>
+    <td><b>Notes</b></td>
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
@@ -735,13 +735,13 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Notes</b></td>
     <td colspan="3">US 05.03.01
                 <br>US 05.02.01
                 <br>US 08.01.01
+  </tr>
+  <tr>
+    <td><b>Notes</b></td>
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
