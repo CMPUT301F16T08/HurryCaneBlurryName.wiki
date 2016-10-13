@@ -3,5 +3,6 @@
 * [Story Board](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Story-Board)
 * [User Stories](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/User-Stories)
 * [Use Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Use-Cases)
+* [Test Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Test-Cases)
 * [Glossary](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Glossary)
 * [Contributors](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Contributors)
