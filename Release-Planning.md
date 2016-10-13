@@ -1,10 +1,10 @@
 ## Release Planning Text
-1. Preparation
+### Preparation
 * Finish Rider-Driver-Request UML Diagram
 * Set-up a Server
 * Keep up-to-date: unitTest,  UI StoryBoard, Release Planning
 
-2. Development Stages
+### Development Stages
 * Stage 1: Basic Framework
 		- Basic User Abstract Class, Rider and Driver
 		- Basic Request Abstract Class, Rider_Request and Driver_Request
