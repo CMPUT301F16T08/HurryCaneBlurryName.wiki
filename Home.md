@@ -1,12 +1,12 @@
 #RYDE
 ![temp logo](http://www.nhc.noaa.gov/images/hurricanestrong.png)
 
-1. <a href="#what">What is HurryCaneBlurry?</a>
-2. <a href="#for">What is HurryCaneBlurryName For?</a>
+1. <a href="#what">What is RYDE?</a>
+2. <a href="#for">What is RYDE For?</a>
 3. <a href="#tech">Tech Details</a>
 
 <a name="what" />
-## What is HurryCaneBlurry?
+## What is RYDE?
 RYDE is an Uber-like software that allows users to become either riders or drivers. Drivers are allowed to search for recent ride requests, and for riders to post requests for rides. Riders will describe the start and end of their ride and their suggested payment. Drivers will browse for nearby requests and accept ride requests that they are willing to fulfil.
 
 <a name="for" />
