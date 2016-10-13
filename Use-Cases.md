@@ -32,14 +32,20 @@
     <td><b>Basic Flow</b></td>
     <td colspan="3">1. System prompts Rider for two locations
                 <br>2. Rider submits two locations
-                <br>3. System provides estimate of trip
-                <br>4. Rider confirms/submits estimate for trip
-                <br>5. System saves new request</td>
+                <br>3. System prompts Rider for a description
+                <br>4. Rider submits a description (Optional)
+                <br>5. System provides estimate of trip
+                <br>6. Rider confirms/submits estimate for trip
+                <br>7. System saves new request</td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2 Locations are too far apart, or inaccessible from each other.
-                <br>2.1 System returns to step 1.
+    <td colspan="3">2   Locations are too far apart, or inaccessible from each other
+                <br>2.1 System returns to step 1
+                <br>4   Description too long
+                <br>4.1 System prompts user to shorten description
+                <br>4.2 User complies
+                <br>4.3 System returns to step 4
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -585,7 +591,7 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">3 There are no matching ride requests
+    <td colspan="3">3   There are no matching ride requests
                 <br>3.1 System goes back to step 1
   </tr>
   <tr>
