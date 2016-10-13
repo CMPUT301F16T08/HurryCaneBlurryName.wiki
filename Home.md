@@ -4,6 +4,12 @@
 1. <a href="#what">What is RYDE?</a>
 2. <a href="#for">What is RYDE For?</a>
 3. <a href="#tech">Tech Details</a>
+4. <a [Development](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Development)</a>
+5. Product [Story Board](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Story-Board)
+6. [User Stories](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/User-Stories)
+7. [Use Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Use-Cases)
+8. Project [Glossary](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Glossary)
+9. List of [Contributors](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Contributors)
 
 <a name="what" />
 ## What is RYDE?
