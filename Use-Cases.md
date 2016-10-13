@@ -38,7 +38,8 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">
+    <td colspan="3">2 Locations are too far apart, or inaccessible from each other.
+                <br>2.1 System returns to step 1.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -584,7 +585,8 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">
+    <td colspan="3">3 There are no matching ride requests
+                <br>3.1 System goes back to step 1
   </tr>
   <tr>
     <td><b>Qualities</b></td>
