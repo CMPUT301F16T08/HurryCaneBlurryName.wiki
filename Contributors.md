@@ -24,11 +24,11 @@ UI Storyboard/Mockup
 
 Chen:
 
-*plan part 4 & 5
+* plan part 4 & 5
 
 Christina:
 
-*Textual Use cases
+* Textual Use cases
 
 Nolan:
 
