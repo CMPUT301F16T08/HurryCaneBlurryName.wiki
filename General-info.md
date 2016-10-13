@@ -48,16 +48,3 @@ Blaz:
 
 * runnable tests
 
-
-
-#competition:
-
-https://www.uber.com
-
-![Uber logo](http://cos.h-cdn.co/assets/16/05/768x285/gallery-1454513250-uber-new.jpg)
-
-http://www.tappcar.com/
-
-![tappcarlogo](http://www.stylemedude.com/wp-content/uploads/2016/06/tappcar.jpg)
-
-
