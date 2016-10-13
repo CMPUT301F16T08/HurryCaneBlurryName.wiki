@@ -9,7 +9,7 @@ See [Use Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Use-C
 
 <a name="test" />
 ## Test Cases
-See Test Cases
+See [Test Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Test-Cases)
 
 <a name="storyboard" />
 ## Storyboard
