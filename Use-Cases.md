@@ -102,7 +102,9 @@
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. System displays all ride requests and driver acceptances associated with user</td>
+    <td colspan="3">1. System displays all ride requests and driver acceptances associated with user
+                <br>2. User selects to view start and end locations
+                <br>3. System displays ride start and end locations on a map</td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
@@ -128,6 +130,7 @@
     <td><b>Related Artifacts</b></td>
     <td colspan="3">US 01.02.01
                 <br>US 02.01.01
+                <br>US 10.02.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -294,7 +297,7 @@
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3">Ride views the available request acceptances for a ride request and confirms one Drivern</td>
+    <td colspan="3">Rider views the available request acceptances for a ride request and confirms one Driver</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
