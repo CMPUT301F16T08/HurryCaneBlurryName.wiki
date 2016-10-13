@@ -8,8 +8,9 @@
 5. [Story Board](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Storyboard)
 6. [User Stories](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/User-Stories)
 7. [Use Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Use-Cases)
-8. [Project Glossary](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Glossary)
-9. [Contributors and Tasks](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Contributors)
+8. [Test Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Test-Cases)
+9. [Project Glossary](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Glossary)
+10.[Contributors and Tasks](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Contributors)
 
 <a name="what" />
 ## What is RYDE?
