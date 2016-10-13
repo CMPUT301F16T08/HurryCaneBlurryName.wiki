@@ -5,7 +5,7 @@
 2. <a href="#for">What is RYDE For?</a>
 3. <a href="#tech">Tech Details</a>
 4. [Product Development](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Development)
-5. [Story Board](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Story-Board)
+5. [Story Board](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Storyboard)
 6. [User Stories](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/User-Stories)
 7. [Use Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Use-Cases)
 8. [Project Glossary](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Glossary)
