@@ -1,6 +1,6 @@
 * [Home](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki)
 * [Development](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Development)
-* [Story Board](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Storyboard)
+* [UI and Story Board](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Storyboard)
 * [User Stories](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/User-Stories)
 * [Use Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Use-Cases)
 * [Test Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Test-Cases)
