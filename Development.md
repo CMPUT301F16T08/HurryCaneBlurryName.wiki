@@ -17,4 +17,4 @@ See [Storyboard](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Stor
 
 <a name="plan" />
 ## Release Planning
-See [Release Planning](https://docs.google.com/a/ualberta.ca/spreadsheets/d/1386J_PdxEiXT3rXhUCOt9g60xWO6dWs706V9veVWPEk/edit?usp=sharing "Release Planning Gantt Chart")
+See [Release Planning](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Release-Planning "Release Planning Gantt Chart")
