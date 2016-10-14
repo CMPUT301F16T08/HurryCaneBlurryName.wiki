@@ -4,5 +4,6 @@
 * [User Stories](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/User-Stories)
 * [Use Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Use-Cases)
 * [Test Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Test-Cases)
+* [Release Planning](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Glossary)
 * [Contributors](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Contributors)
