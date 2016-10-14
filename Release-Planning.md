@@ -50,4 +50,4 @@
 * Stage 5: Bug Fixes
 
 ## Gantt Chart
-See [Gantt Chart](https://docs.google.com/a/ualberta.ca/spreadsheets/d/1386J_PdxEiXT3rXhUCOt9g60xWO6dWs706V9veVWPEk/edit?usp=sharing "Release Planning Gantt Chart")
+See [Gantt Chart](https://docs.google.com/a/ualberta.ca/spreadsheets/d/1Pejr3o2gkyhB00-mlSPPgANA4l1vZ_o-yD4MylJ6reU/edit?usp=sharing "Release Planning Gantt Chart")
