@@ -11,6 +11,7 @@
 8. [Test Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Test-Cases)
 9. [Project Glossary](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Glossary)
 10. [Contributors and Tasks](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Contributors)
+11. [UML Diagram](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/UML-Diagram)
 
 <a name="what" />
 ## What is RYDE?
