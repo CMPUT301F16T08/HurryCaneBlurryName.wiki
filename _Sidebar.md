@@ -7,3 +7,4 @@
 * [Release Planning](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Glossary)
 * [Contributors](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Contributors)
+* [UML Diagram](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/UML-Diagram)
