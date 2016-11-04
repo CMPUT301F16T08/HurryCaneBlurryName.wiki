@@ -10,8 +10,10 @@ https://eclass.srv.ualberta.ca/pluginfile.php/2897327/mod_resource/content/5/Cod
 
 ##Sourcing
 URL 
+
 date accessed - author
 
 ##Git
 Branch for new features ----- initials_branchname
+
 Pull request when done and review code to merge into master.
