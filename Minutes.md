@@ -68,3 +68,59 @@ Stephen's advice:
 - how easy is google maps: same api/functionality, might be smoother
 - command design pattern (queue of commands for offline functionality)
 - save local copy of requests as json
+
+--------------------------------------------------
+11/15/2016 After Project Part 5
+
+###Nolan
+####Work Done 
+Google matrix requests – request for two location by actual name, returns time between them and distance.
+
+####Blockers
+350 project, 366 Assignment
+
+####Work To Do
+Get matrix request in app
+
+###Christina
+####Work Done 
+Elastic Search Controller classes, querying into request lists in app
+
+####Blockers
+Surprise project
+
+####Work To Do
+Getting elastic search with geo-points, driver search
+
+###Chen
+####Work Done 
+XML, user profile, variable handling between activities
+
+####Blockers
+340 366 assignments
+
+####Work To Do
+Finish XML, help others
+
+###Jian
+####Work Done 
+Storyboard finished on GitHub, XMLs
+
+####Blockers
+350,366 assignments
+
+####Work To Do
+Work on logo, language localization, UI prettiness, testing
+
+###Blaz
+####Work Done 
+Google maps routing locating and searching, storyboard, Command design pattern for offline requests
+
+####Blockers
+Midterm, 10 page essay
+
+####Work To Do
+Get offline commands working 100%
+
+
+
