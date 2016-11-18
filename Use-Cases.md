@@ -759,3 +759,72 @@
     <td colspan="3">
   </tr>
 </table>
+
+<table>
+  <tr>
+    <td><b>Use Case ID</b></td>
+    <td>UC-2</td>
+    <td><b>Use Case name</b></td>
+    <td>Car details</td>
+  </tr>
+  <tr>
+    <td><b>Participating Actors</b></td>
+    <td colspan="3">Rider</td>
+  </tr>
+  <tr>
+    <td><b>Goal</b></td>
+    <td colspan="3">View description of the driver's vehicle</td>
+  </tr>
+  <tr>
+    <td><b>Trigger</b></td>
+    <td colspan="3"></td>
+  </tr>
+  <tr>
+    <td><b>Precondition</b></td>
+    <td colspan="3"></td>
+  </tr>
+  <tr>
+    <td><b>Postcondition</b></td>
+    <td colspan="3"></td>
+  </tr>
+  <tr>
+    <td><b>Basic Flow</b></td>
+    <td colspan="3">1. System displays all ride requests and driver acceptances associated with user
+                <br>2. User selects to view start and end locations
+                <br>3. System displays ride start and end locations on a map</td>
+  </tr>
+  <tr>
+    <td><b>Exceptions</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Qualities</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Constraints</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Includes</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Extends</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Related Artifacts</b></td>
+    <td colspan="3">US 01.02.01
+                <br>US 02.01.01
+                <br>US 10.02.01
+  </tr>
+  <tr>
+    <td><b>Notes</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Open Issues</b></td>
+    <td colspan="3">
+  </tr>
+</table>
