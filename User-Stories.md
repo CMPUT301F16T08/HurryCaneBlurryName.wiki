@@ -40,6 +40,11 @@ As a rider, I want to confirm the completion of a request and enable payment.
 
 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
 
+**US 1.09.01** (added 2016-11-14)
+
+As a rider, I should see a description of the driver's vehicle.
+
+
 
 ## Status
 
@@ -61,6 +66,10 @@ As a user, I want to edit the contact information in my profile.
 
 As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
+**US 03.04.01** (added 2016-11-14)
+
+As a driver, in my profile I can provide details about the vehicle I drive.
+
 ##Searching
 
 **US 04.01.01**
@@ -70,6 +79,19 @@ As a driver, I want to browse and search for open requests by geo-location.
 **US 04.02.01**
 
 As a driver, I want to browse and search for open requests by keyword.
+
+**US 04.03.01** (added 2016-11-14)
+
+As a driver, I should be able filter request searches by price per KM and price.
+
+**US 04.04.01** (added 2016-11-14)
+
+As a driver, I should be able to see the addresses of the requests.
+
+**US 04.05.01** (added 2016-11-14)
+
+As a driver, I should be able to search by address or nearby an address.
+
 
 ## Accepting
 
