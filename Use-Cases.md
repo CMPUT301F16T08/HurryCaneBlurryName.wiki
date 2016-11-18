@@ -765,11 +765,11 @@
     <td><b>Use Case ID</b></td>
     <td>UC-2</td>
     <td><b>Use Case name</b></td>
-    <td>Car details</td>
+    <td>ViewCarDetails</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3">Rider(primary), Driver</td>
+    <td colspan="3">Rider (primary), Driver</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
@@ -818,6 +818,75 @@
     <td colspan="3">US 01.02.01
                 <br>US 02.01.01
                 <br>US 10.02.01
+  </tr>
+  <tr>
+    <td><b>Notes</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Open Issues</b></td>
+    <td colspan="3">
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td><b>Use Case ID</b></td>
+    <td>UC-2</td>
+    <td><b>Use Case name</b></td>
+    <td>EditCarDetails</td>
+  </tr>
+  <tr>
+    <td><b>Participating Actors</b></td>
+    <td colspan="3">Driver (primary), Rider</td>
+  </tr>
+  <tr>
+    <td><b>Goal</b></td>
+    <td colspan="3">Driver edit description of vehicle</td>
+  </tr>
+  <tr>
+    <td><b>Trigger</b></td>
+    <td colspan="3">User selects EditProfile</td>
+  </tr>
+  <tr>
+    <td><b>Precondition</b>Login in</td>
+    <td colspan="3"></td>
+  </tr>
+  <tr>
+    <td><b>Postcondition</b>Car information displayed.</td>
+    <td colspan="3"></td>
+  </tr>
+  <tr>
+    <td><b>Basic Flow</b></td>
+    <td colspan="3">1. System displays vehicle information under user and contact information
+                <br>2. User selects Edit
+                <br>3. System displays ride start and end locations on a map
+                <br>4. User enters changes to information and selects Save
+                <br>5. System returns to Step 1</td>
+  </tr>
+  <tr>
+    <td><b>Exceptions</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Qualities</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Constraints</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Includes</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Extends</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Related Artifacts</b></td>
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Notes</b></td>
