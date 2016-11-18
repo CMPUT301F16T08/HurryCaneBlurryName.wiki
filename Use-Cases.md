@@ -769,7 +769,7 @@
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3">Rider</td>
+    <td colspan="3">Rider(primary), Driver</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
