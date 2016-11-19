@@ -850,12 +850,12 @@
     <td colspan="3">User selects EditProfile</td>
   </tr>
   <tr>
-    <td><b>Precondition</b>Login in</td>
-    <td colspan="3"></td>
+    <td><b>Precondition</b></td>
+    <td colspan="3">Login in</td>
   </tr>
   <tr>
-    <td><b>Postcondition</b>Car information displayed.</td>
-    <td colspan="3"></td>
+    <td><b>Postcondition</b></td>
+    <td colspan="3">Car information displayed</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
