@@ -898,3 +898,201 @@
     <td colspan="3">
   </tr>
 </table>
+
+<table>
+  <tr>
+    <td><b>Use Case ID</b></td>
+    <td>UC-14</td>
+    <td><b>Use Case name</b></td>
+    <td>PriceEstimate</td>
+  </tr>
+  <tr>
+    <td><b>Participating Actors</b></td>
+    <td colspan="3">Rider (Primary)</td>
+  </tr>
+  <tr>
+    <td><b>Goal</b></td>
+    <td colspan="3">Rider can estimate the price of a ride based upon distance</td>
+  </tr>
+  <tr>
+    <td><b>Trigger</b></td>
+    <td colspan="3">User click "Set Route"</td>
+  </tr>
+  <tr>
+    <td><b>Precondition</b></td>
+    <td colspan="3">Select start and destination on the map</td>
+  </tr>
+  <tr>
+    <td><b>Postcondition</b></td>
+    <td colspan="3">System displays price estimation along with start and destination</td>
+  </tr>
+  <tr>
+    <td><b>Basic Flow</b></td>
+    <td colspan="3">1. User click destination and start on map
+                <br>2. User click "Set Route"
+                <br>3. System displays price estimation along with start and destination
+                </td>
+  </tr>
+  <tr>
+    <td><b>Exceptions</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Qualities</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Constraints</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Includes</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Extends</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Related Artifacts</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Notes</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Open Issues</b></td>
+    <td colspan="3">
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td><b>Use Case ID</b></td>
+    <td>UC-15</td>
+    <td><b>Use Case name</b></td>
+    <td>SeeAddress</td>
+  </tr>
+  <tr>
+    <td><b>Participating Actors</b></td>
+    <td colspan="3">Driver (Primary), Rider</td>
+  </tr>
+  <tr>
+    <td><b>Goal</b></td>
+    <td colspan="3">Driver can see addresses (start and end) of requests</td>
+  </tr>
+  <tr>
+    <td><b>Trigger</b></td>
+    <td colspan="3">Driver click search open requests</td>
+  </tr>
+  <tr>
+    <td><b>Precondition</b></td>
+    <td colspan="3">Select search open request</td>
+  </tr>
+  <tr>
+    <td><b>Postcondition</b></td>
+    <td colspan="3">System displays the requests</td>
+  </tr>
+  <tr>
+    <td><b>Basic Flow</b></td>
+    <td colspan="3">1. User click search open requests</td>
+  </tr>
+  <tr>
+    <td><b>Exceptions</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Qualities</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Constraints</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Includes</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Extends</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Related Artifacts</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Notes</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Open Issues</b></td>
+    <td colspan="3">
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td><b>Use Case ID</b></td>
+    <td>UC-15</td>
+    <td><b>Use Case name</b></td>
+    <td>SearchByAddress</td>
+  </tr>
+  <tr>
+    <td><b>Participating Actors</b></td>
+    <td colspan="3">Rider (primary)</td>
+  </tr>
+  <tr>
+    <td><b>Goal</b></td>
+    <td colspan="3">Rider can search by address or nearby an address</td>
+  </tr>
+  <tr>
+    <td><b>Trigger</b></td>
+    <td colspan="3">Rider click text input on top of the map</td>
+  </tr>
+  <tr>
+    <td><b>Precondition</b></td>
+    <td colspan="3">Login</td>
+  </tr>
+  <tr>
+    <td><b>Postcondition</b></td>
+    <td colspan="3">Display pins on the map of the location where the user searched</td>
+  </tr>
+  <tr>
+    <td><b>Basic Flow</b></td>
+    <td colspan="3">1. Rider click text input on top of the map</td>
+  </tr>
+  <tr>
+    <td><b>Exceptions</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Qualities</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Constraints</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Includes</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Extends</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Related Artifacts</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Notes</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Open Issues</b></td>
+    <td colspan="3">
+  </tr>
+</table>
