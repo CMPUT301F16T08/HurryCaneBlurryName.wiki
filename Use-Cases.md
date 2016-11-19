@@ -763,7 +763,7 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-2</td>
+    <td>UC-12</td>
     <td><b>Use Case name</b></td>
     <td>ViewCarDetails</td>
   </tr>
@@ -832,7 +832,7 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-2</td>
+    <td>UC-13</td>
     <td><b>Use Case name</b></td>
     <td>EditCarDetails</td>
   </tr>
