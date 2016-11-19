@@ -781,17 +781,19 @@
   </tr>
   <tr>
     <td><b>Precondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Need to be in open request tab.</td>
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Display vehicle information along with driver information</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. System displays all ride requests and driver acceptances associated with user
-                <br>2. User selects to view start and end locations
-                <br>3. System displays ride start and end locations on a map</td>
+    <td colspan="3">1. User has pending request (in open request tab)
+                <br>2. User selects the pending request
+                <br>3. System displays a list of drivers who accepted the request
+                <br>4. User click on one of the driver
+                <br>5. System displays driver's vehicle info along with other info</td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
@@ -815,9 +817,8 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">US 01.02.01
-                <br>US 02.01.01
-                <br>US 10.02.01
+    <td colspan="3">US 1.09.01
+
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -886,7 +887,7 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
+    <td colspan="3">US 1.09.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
