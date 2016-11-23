@@ -1035,7 +1035,7 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-15</td>
+    <td>UC-16</td>
     <td><b>Use Case name</b></td>
     <td>SearchByAddress</td>
   </tr>
