@@ -6,5 +6,6 @@
 * [Test Cases](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Test-Cases)
 * [Release Planning](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Glossary)
+* [Reuse Statement](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Reuse-Statement)
 * [Contributors](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/Contributors)
 * [UML Diagram](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/wiki/UML-Diagram)
