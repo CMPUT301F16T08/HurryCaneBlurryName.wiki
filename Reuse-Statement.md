@@ -1,5 +1,6 @@
-The following third-party open-source materials were used in this project:
+The following third-party materials were used in this project:
 
 
-RangeBar:
+RangeBar by Edmodo: 
+
 https://github.com/edmodo/range-bar
