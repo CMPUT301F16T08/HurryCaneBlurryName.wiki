@@ -49,5 +49,11 @@
 		
 * Stage 5: Bug Fixes
 
+### After-Development Stages
+* Stability Maintenance
+* Address Feedback From Client, More Potential Use Cases in Future
+* Improve UI, Match More Activities Into Material Design
+* Advertising
+
 ## Gantt Chart
 See [Gantt Chart](https://docs.google.com/a/ualberta.ca/spreadsheets/d/1Pejr3o2gkyhB00-mlSPPgANA4l1vZ_o-yD4MylJ6reU/edit?usp=sharing "Release Planning Gantt Chart")
