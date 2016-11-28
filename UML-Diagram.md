@@ -1,3 +1,3 @@
-Version 2
+Version 3
 
-![UML](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/blob/master/docs/UML%20.png)
+![UML](https://github.com/CMPUT301F16T08/HurryCaneBlurryName/blob/master/docs/UML%203.png)
