@@ -1,6 +1,11 @@
 #RYDE
 ![temp logo](http://www.nhc.noaa.gov/images/hurricanestrong.png)
 
+VIDEO:
+
+https://youtu.be/Sm4I7PSLhM4
+
+
 1. <a href="#what">What is RYDE?</a>
 2. <a href="#for">What is RYDE For?</a>
 3. <a href="#tech">Tech Details</a>
