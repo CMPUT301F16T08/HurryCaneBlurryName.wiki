@@ -143,3 +143,7 @@ As a rider, I want to specify a start and end geo locations on a map for a reque
 **US 10.02.01**
 
 As a driver, I want to view start and end geo locations on a map for a request.
+
+**US 10.02.Lambda**
+
+As a Blaz i wanna https://youtu.be/uplHoQhiLq0
